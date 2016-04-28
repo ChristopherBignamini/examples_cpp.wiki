@@ -1,11 +1,18 @@
 Main topics:  
-1) Introduction  
-   TDD  
-   Generic programming  
-  
-2) Memory management  
-   Move semantic  
-   Smart pointers  
-   Binding  
-  
-3) 
+
+1. Introduction, TDD, Generic programming,... (MB)  
+1. Memory management, Move semantic, Smart pointers, Binding,... (MB)  
+1. Lambda (MB)  
+1. Template metaprogramming, Variadic templates,... (MB)  
+1. STL (MB)
+1. Constexpr, Regex,... (PC)  
+1. Traits, STL Traits,... (PC)
+1. Threads, Random, TBB,... (CB)  
+1. C++ idioms: SFINAE, CRTP, RAII (CB), PIMPL, Object Generator,...
+1. Design patterns for HPC 
+
+Other:
+1. Variant  
+1. Boost Program Option  
+1. Libraries:???  
+
