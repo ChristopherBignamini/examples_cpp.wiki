@@ -19,34 +19,7 @@ Other:
   
 Agenda:  
 
-{|
-|-
-! Mon 26
-! Tue 27
-! Web 28
-|-
-| row 1, cell 1
-| row 1, cell 2
-| row 1, cell 3
-|-
-| row 2, cell 1
-| row 2, cell 2
-| row 2, cell 3
-|}
-  
-| class="wikitable"
-|+ Caption: example table
-|-
-! header1
-! header2
-! header3
-|-
-| row1cell1
-| row1cell2
-| row1cell3
-|-
-| row2cell1
-| row2cell2
-| row2cell3
-|}
-
+             |    Mon 26     |    Tue 26     |    Wed 28    |
+------------ | ------------- | ------------- | ------------- 
+   morning   |     1,2,3     |     4,5,6     |     7,8      |
+  afternoon  |     1,2,3     |     4,5,6     |long exercises|
