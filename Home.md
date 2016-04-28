@@ -11,7 +11,7 @@ Main topics:
 1. C++ idioms: SFINAE, CRTP, RAII (CB), PIMPL, Object Generator,...
 1. Design patterns for HPC 
 
-Other:
+Other:  
 1. Variant  
 1. Boost Program Option  
 1. Libraries:???  
