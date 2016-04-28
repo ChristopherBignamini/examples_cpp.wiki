@@ -12,7 +12,7 @@ Main topics:
 1. Design patterns for HPC 
 
 Other:  
+  
 1. Variant  
-1. Boost Program Option  
-1. Libraries:???  
-
+2. Boost Program Options  
+3. Libraries: ???
